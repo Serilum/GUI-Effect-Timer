@@ -1,7 +1,7 @@
 package com.serilum.guieffecttimer;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.guieffecttimer.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.guieffecttimer.util.Reference;
 import net.neoforged.bus.api.IEventBus;

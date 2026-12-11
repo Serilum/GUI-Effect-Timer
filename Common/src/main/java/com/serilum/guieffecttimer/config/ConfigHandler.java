@@ -1,6 +1,6 @@
 package com.serilum.guieffecttimer.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.guieffecttimer.util.Reference;
 
 import java.util.Arrays;

@@ -1,6 +1,6 @@
 package com.serilum.guieffecttimer.util;
 
-import com.natamus.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.ColourFunctions;
 import com.serilum.guieffecttimer.config.ConfigHandler;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
